@@ -49,3 +49,7 @@ def buscar_produto(identificador):
             return produto
 
     return None
+
+def excluir_produto(identificador):
+    referencia = db.reference(f"produtos/{identificador}")
+    referencia.delete()
